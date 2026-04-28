@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="CV de Hatim El Janati - Développeur Web">
+    <meta name="author" content="Hatim El Janati">
+    <title>CV de Hatim El Janati - Développeur Web</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            text-align: center;
+            background: #333;
+            color: white;
+            padding: 20px;
+        }
+
+        img {
+            border-radius: 50%;
+            margin-top: 10px;
+        }
+
+        section {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #ddd;
+        }
+
+        h3 {
+            color: #444;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th {
+            background: #ddd;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 5px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+            background: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #333;
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="top">
+    <h1>Hatim El Janati</h1>
+    <h2>Étudiant en Génie Informatique</h2>
+</header>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Coordonnées</h2>
+    <ul>
+        <li><a href="mailto:eljanatihatim2@gmail.com">eljanatihatim2@gmail.com</a></li>
+        <li>0783253638</li>
+        <li>Tanger, Maroc</li>
+        <li><a href="#" target="_blank">Mon GitHub</a></li>
+    </ul>
+</section>
+
+<!-- A PROPOS -->
+<section id="apropos">
+    <h2>À propos</h2>
+    <p>
+     <p>
+Je suis étudiant en génie informatique à Tanger, passionné par le développement web 
+et la création de sites modernes. Je possède des bases solides en HTML et je cherche 
+à développer mes compétences en programmation et en technologies web afin de construire 
+des projets innovants et professionnels.
+</p>
+
+    </p>
+</section>
+
+<!-- FORMATION -->
+<section id="formation">
+    <h2>Formation</h2>
+    <ol>
+        <li><b>Étudiant en Génie Informatique</b> - FST Tanger (en cours)</li>
+        <li><b>Baccalauréat Sciences Physiques</b> (2025)</li>
+    </ol>
+</section>
+
+<!-- COMPETENCES -->
+<section id="competences">
+    <h2>Compétences</h2>
+    <table>
+        <tr>
+            <th>Catégorie</th>
+            <th>Compétences</th>
+        </tr>
+        <tr>
+            <td>Langages</td>
+            <td>HTML, CSS</td>
+        </tr>
+        <tr>
+            <td>Outils</td>
+            <td>VS Code, Editing</td>
+        </tr>
+        <tr>
+            <td>Technologies</td>
+            <td>Création de sites web</td>
+        </tr>
+        <tr>
+            <td>Langues</td>
+            <td>Arabe, Français, Anglais</td>
+        </tr>
+    </table>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2>Expérience Professionnelle</h2>
+
+    <article>
+        <h3>Projet Personnel</h3>
+        <p><b>Création de sites web</b> (2025)</p>
+        <ul>
+            <li>Création de pages HTML</li>
+            <li>Organisation du contenu web</li>
+        </ul>
+    </article>
+
+    <article>
+        <h3>Projet Académique</h3>
+        <p><b>Travaux pratiques en informatique</b></p>
+        <ul>
+            <li>Apprentissage du HTML</li>
+            <li>Développement de projets simples</li>
+        </ul>
+    </article>
+</section>
+
+<!-- FORMULAIRE -->
+<section id="formulaire-contact">
+    <h2>Me contacter</h2>
+    <p>Remplissez ce formulaire pour me contacter</p>
+
+    <form action="#" method="POST">
+
+        <h3>Informations du recruteur</h3>
+
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="nom" required minlength="2" maxlength="50">
+
+        <label for="entreprise">Entreprise :</label>
+        <input type="text" id="entreprise" name="entreprise" required minlength="2" maxlength="100">
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="tel">Téléphone :</label>
+        <input type="tel" id="tel" name="tel" pattern="[0-9]{10}" placeholder="0612345678">
+
+        <h3>Type de contact</h3>
+
+        <input type="radio" id="stage" name="type" value="stage" required>
+        <label for="stage">Proposition de stage</label><br>
+
+        <input type="radio" id="emploi" name="type" value="emploi">
+        <label for="emploi">Offre d'emploi</label><br>
+
+        <input type="radio" id="freelance" name="type" value="freelance">
+        <label for="freelance">Mission freelance</label><br>
+
+        <input type="radio" id="autre" name="type" value="autre">
+        <label for="autre">Autre</label>
+
+        <br><br>
+
+        <label for="date">Date de disponibilité :</label>
+        <input type="date" id="date" name="date">
+
+        <h3>Message détaillé</h3>
+
+        <label for="message">Votre message :</label>
+        <textarea id="message" name="message" rows="8" cols="50" maxlength="1000"
+            placeholder="Décrivez votre demande..." required></textarea>
+
+        <p>Compétences recherchées (optionnel) :</p>
+
+        <input type="checkbox" id="html" name="competences" value="html">
+        <label for="html">HTML/CSS</label><br>
+
+        <input type="checkbox" id="js" name="competences" value="js">
+        <label for="js">JavaScript</label><br>
+
+        <input type="checkbox" id="react" name="competences" value="react">
+        <label for="react">React</label><br>
+
+        <input type="checkbox" id="node" name="competences" value="node">
+        <label for="node">Node.js</label><br>
+
+        <input type="checkbox" id="python" name="competences" value="python">
+        <label for="python">Python</label>
+
+        <br><br>
+
+        <button type="submit">Envoyer</button>
+        <button type="reset">Réinitialiser</button>
+
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Hatim El Janati</p>
+    <a href="#top" style="color:white;">Retour en haut</a>
+</footer>
+
+</body>
+
+</html>
