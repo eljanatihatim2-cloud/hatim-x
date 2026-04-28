@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -5,82 +6,7 @@
     <meta name="description" content="CV de Hatim El Janati - Développeur Web">
     <meta name="author" content="Hatim El Janati">
     <title>CV de Hatim El Janati - Développeur Web</title>
-
-    <!-- CSS -->
-    <style>
-        body {
-            font-family: Arial;
-            margin: 20px;
-            background-color: #f4f4f4;
-        }
-
-        header {
-            text-align: center;
-            background: #333;
-            color: white;
-            padding: 20px;
-        }
-
-        img {
-            border-radius: 50%;
-            margin-top: 10px;
-        }
-
-        section {
-            background: white;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 10px;
-        }
-
-        h2 {
-            color: #333;
-            border-bottom: 2px solid #ddd;
-        }
-
-        h3 {
-            color: #444;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        table, th, td {
-            border: 1px solid black;
-        }
-
-        th {
-            background: #ddd;
-        }
-
-        form input, form textarea {
-            width: 100%;
-            padding: 5px;
-        }
-
-        button {
-            padding: 10px;
-            margin: 5px;
-            background: #333;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background: #555;
-        }
-
-        footer {
-            text-align: center;
-            padding: 10px;
-            background: #333;
-            color: white;
-        }
-    </style>
-
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -98,7 +24,7 @@
         <li><a href="mailto:eljanatihatim2@gmail.com">eljanatihatim2@gmail.com</a></li>
         <li>0783253638</li>
         <li>Tanger, Maroc</li>
-        <li><a href="#" target="_blank">Mon GitHub</a></li>
+        <li><a href="#" target="_blank">https://github.com/eljanatihatim2-cloud</a></li>
     </ul>
 </section>
 
@@ -106,13 +32,10 @@
 <section id="apropos">
     <h2>À propos</h2>
     <p>
-     <p>
-Je suis étudiant en génie informatique à Tanger, passionné par le développement web 
-et la création de sites modernes. Je possède des bases solides en HTML et je cherche 
-à développer mes compétences en programmation et en technologies web afin de construire 
-des projets innovants et professionnels.
-</p>
-
+        Je suis étudiant en génie informatique à Tanger, passionné par le développement web 
+        et la création de sites modernes. Je possède des bases solides en HTML et je cherche 
+        à développer mes compétences en programmation et en technologies web afin de construire 
+        des projets innovants et professionnels.
     </p>
 </section>
 
@@ -129,26 +52,30 @@ des projets innovants et professionnels.
 <section id="competences">
     <h2>Compétences</h2>
     <table>
-        <tr>
-            <th>Catégorie</th>
-            <th>Compétences</th>
-        </tr>
-        <tr>
-            <td>Langages</td>
-            <td>HTML, CSS</td>
-        </tr>
-        <tr>
-            <td>Outils</td>
-            <td>VS Code, Editing</td>
-        </tr>
-        <tr>
-            <td>Technologies</td>
-            <td>Création de sites web</td>
-        </tr>
-        <tr>
-            <td>Langues</td>
-            <td>Arabe, Français, Anglais</td>
-        </tr>
+        <thead>
+            <tr>
+                <th>Catégorie</th>
+                <th>Compétences</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Langages</td>
+                <td>HTML, CSS</td>
+            </tr>
+            <tr>
+                <td>Outils</td>
+                <td>VS Code, Editing</td>
+            </tr>
+            <tr>
+                <td>Technologies</td>
+                <td>Création de sites web</td>
+            </tr>
+            <tr>
+                <td>Langues</td>
+                <td>Arabe, Français, Anglais</td>
+            </tr>
+        </tbody>
     </table>
 </section>
 
@@ -223,8 +150,8 @@ des projets innovants et professionnels.
 
         <p>Compétences recherchées (optionnel) :</p>
 
-        <input type="checkbox" id="html" name="competences" value="html">
-        <label for="html">HTML/CSS</label><br>
+        <input type="checkbox" id="html-skill" name="competences" value="html">
+        <label for="html-skill">HTML/CSS</label><br>
 
         <input type="checkbox" id="js" name="competences" value="js">
         <label for="js">JavaScript</label><br>
@@ -249,9 +176,8 @@ des projets innovants et professionnels.
 <!-- FOOTER -->
 <footer>
     <p>© 2026 Hatim El Janati</p>
-    <a href="#top" style="color:white;">Retour en haut</a>
+    <a href="#top">Retour en haut</a>
 </footer>
 
 </body>
-
 </html>

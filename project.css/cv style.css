@@ -1,0 +1,167 @@
+/* ===== EXERCICE 1 — Styles globaux ===== */
+:root {
+  --primary: #2563EB;
+  --dark: #1F2937;
+  --light: #F3F4F6;
+  --accent: #10B981;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #1F2937;
+  margin: 0;
+  padding: 0;
+  background-color: #F3F4F6;
+}
+
+header {
+  background-color: var(--primary);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header h2 {
+  font-size: 1.2rem;
+  font-weight: normal;
+  opacity: 0.85;
+}
+
+header img {
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-top: 15px;
+}
+
+section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+  color: var(--primary);
+  font-size: 1.4rem;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 8px;
+}
+
+#contact ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--accent);
+}
+
+#competences table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#competences th,
+#competences td {
+    padding: 10px 15px;
+    border: 1px solid #E5E7EB;
+}
+
+#competences th {
+    background-color: var(--primary);
+    color: white;
+    text-align: left;
+}
+
+#competences tbody tr:hover {
+    background-color: #EFF6FF;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #D1D5DB;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+button[type="submit"] {
+  background-color: var(--primary);
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button[type="submit"]:hover {
+  background-color: #1D4ED8;
+}
+
+button[type="reset"] {
+  background-color: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  padding: 12px 30px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button[type="reset"]:hover {
+  background-color: #EFF6FF;
+}
+
+
+footer {
+  background-color: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: white;
+}
+
+footer a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
